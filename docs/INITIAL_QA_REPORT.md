@@ -136,22 +136,25 @@
 
 ---
 
-## 6. Evidence & Local Artifact Paths
+## 6. Preserved Evidence & Repository Paths
 
-> **Note:** The screenshots, recordings, and Lighthouse reports listed below were generated in local browser QA session/temp directories outside the Git repository and are **not** committed to the repository.
+See [qa-evidence/EVIDENCE_README.md](./qa-evidence/EVIDENCE_README.md) for full metadata, file sizes, environment details, and bug mappings.
 
-- **1920x1080 Hero:** `C:/Users/veers/.gemini/antigravity/brain/d047c2f5-9107-47bf-9eef-976eb95d1e5e/.system_generated/steps/21/media_0.png`
-- **1920x1080 Full Page:** `C:\Users\veers\AppData\Local\Temp\chrome-devtools-mcp-3hhIw3\screenshot.png`
-- **1366x768 Admissions Form:** `C:/Users/veers/.gemini/antigravity/brain/d047c2f5-9107-47bf-9eef-976eb95d1e5e/.system_generated/steps/179/media_0.png`
-- **768x1024 Tablet Full Page:** `C:\Users\veers\AppData\Local\Temp\chrome-devtools-mcp-mgfiLS\screenshot.png`
-- **390x844 Mobile Full Page:** `C:/Users/veers/.gemini/antigravity/brain/d047c2f5-9107-47bf-9eef-976eb95d1e5e/.system_generated/steps/194/media_0.png`
-- **390x844 Mobile Nav Drawer:** `C:/Users/veers/.gemini/antigravity/brain/d047c2f5-9107-47bf-9eef-976eb95d1e5e/.system_generated/steps/201/media_0.png`
-- **360x800 Small Mobile Hero:** `C:/Users/veers/.gemini/antigravity/brain/d047c2f5-9107-47bf-9eef-976eb95d1e5e/.system_generated/steps/222/media_0.png`
-- **1920x1080 Keyboard Focus Ring:** `C:/Users/veers/.gemini/antigravity/brain/d047c2f5-9107-47bf-9eef-976eb95d1e5e/.system_generated/steps/235/media_0.png`
+- **Desktop & Laptop Screenshots:**
+  - [desktop-1920x1080-hero.png](./qa-evidence/screenshots/desktop/desktop-1920x1080-hero.png)
+  - [desktop-1920x1080-full-page.png](./qa-evidence/screenshots/desktop/desktop-1920x1080-full-page.png)
+  - [desktop-1920x1080-keyboard-focus.png](./qa-evidence/screenshots/desktop/desktop-1920x1080-keyboard-focus.png)
+  - [laptop-1366x768-admissions-form.png](./qa-evidence/screenshots/desktop/laptop-1366x768-admissions-form.png)
+- **Tablet Screenshots:**
+  - [tablet-768x1024-full-page.png](./qa-evidence/screenshots/tablet/tablet-768x1024-full-page.png)
+- **Mobile Screenshots:**
+  - [mobile-390x844-full-page.png](./qa-evidence/screenshots/mobile/mobile-390x844-full-page.png)
+  - [mobile-390x844-nav-drawer.png](./qa-evidence/screenshots/mobile/mobile-390x844-nav-drawer.png)
+  - [mobile-360x800-hero.png](./qa-evidence/screenshots/mobile/mobile-360x800-hero.png)
 - **Browser QA Recordings:**
-  - `C:/Users/veers/.gemini/antigravity/brain/d047c2f5-9107-47bf-9eef-976eb95d1e5e/recording.mp4`
-  - `C:/Users/veers/.gemini/antigravity/brain/d047c2f5-9107-47bf-9eef-976eb95d1e5e/recording_2.mp4`
-  - `C:/Users/veers/.gemini/antigravity/brain/d047c2f5-9107-47bf-9eef-976eb95d1e5e/recording_3.mp4`
+  - [recording.mp4](./qa-evidence/recordings/recording.mp4)
+  - [recording_3.mp4](./qa-evidence/recordings/recording_3.mp4)
+  - `recording_2.mp4` (~23.1 MB) — Excluded from Git due to file size; see [EVIDENCE_README.md](./qa-evidence/EVIDENCE_README.md#4-browser-qa-recordings-recordings) for storage alternatives.
 - **Lighthouse Reports:**
-  - `C:\Users\veers\AppData\Local\Temp\chrome-devtools-mcp-leq8Xp\report.json`
-  - `C:\Users\veers\AppData\Local\Temp\chrome-devtools-mcp-R5SjSy\report.html`
+  - [lighthouse-report.json](./qa-evidence/lighthouse/lighthouse-report.json)
+  - [lighthouse-report.html](./qa-evidence/lighthouse/lighthouse-report.html)
