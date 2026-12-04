@@ -63,12 +63,18 @@ function validateField(name, value) {
   }
 }
 
-export default function AdmissionForm({ selectedProgram, onProgramChange }) {
+export default function AdmissionForm({
+  selectedProgram,
+  onProgramChange,
+  submittedRef,
+  onSubmittedChange,
+}) {
   const [formData, setFormData] = useState(INITIAL_FORM);
   const [errors, setErrors] = useState({});
   const [touched, setTouched] = useState({});
   const [isSubmitting, setIsSubmitting] = useState(false);
-  const [submittedRef, setSubmittedRef] = useState(null);
+
+  const programError = selectedProgram ? '' : errors.program;
 
   const handleChange = (e) => {
     const { name, value, type, checked } = e.target;
@@ -126,7 +132,7 @@ export default function AdmissionForm({ selectedProgram, onProgramChange }) {
     setTimeout(() => {
       const randomCode = Math.floor(1000 + Math.random() * 9000);
       setIsSubmitting(false);
-      setSubmittedRef({
+      onSubmittedChange({
         id: `ALA-2027-${randomCode}`,
         name: formData.fullName.trim(),
         program: selectedProgram,
@@ -140,7 +146,7 @@ export default function AdmissionForm({ selectedProgram, onProgramChange }) {
     onProgramChange('');
     setErrors({});
     setTouched({});
-    setSubmittedRef(null);
+    onSubmittedChange(null);
   };
 
   return (
@@ -339,12 +345,12 @@ export default function AdmissionForm({ selectedProgram, onProgramChange }) {
                 <select
                   id="enquiry-program"
                   name="program"
-                  className={`form-input ${errors.program ? 'form-input--error' : ''}`}
+                  className={`form-input ${programError ? 'form-input--error' : ''}`}
                   value={selectedProgram}
                   onChange={handleChange}
                   onBlur={handleBlur}
-                  aria-invalid={Boolean(errors.program)}
-                  aria-describedby={errors.program ? 'err-program' : undefined}
+                  aria-invalid={Boolean(programError)}
+                  aria-describedby={programError ? 'err-program' : undefined}
                 >
                   <option value="">Choose a program</option>
                   {COURSES.map((course) => (
@@ -353,9 +359,9 @@ export default function AdmissionForm({ selectedProgram, onProgramChange }) {
                     </option>
                   ))}
                 </select>
-                {errors.program && (
+                {programError && (
                   <span id="err-program" className="form-error" role="alert">
-                    <AlertCircle size={13} /> {errors.program}
+                    <AlertCircle size={13} /> {programError}
                   </span>
                 )}
               </div>

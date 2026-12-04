@@ -11,8 +11,11 @@ import { COURSES } from './data/academyData';
 
 export default function App() {
   const [selectedProgram, setSelectedProgram] = useState('');
+  const [submittedRef, setSubmittedRef] = useState(null);
 
   const handleSelectProgram = (programTitle) => {
+    setSubmittedRef(null);
+
     if (!programTitle) {
       setSelectedProgram('');
       return;
@@ -38,6 +41,8 @@ export default function App() {
         <AdmissionForm
           selectedProgram={selectedProgram}
           onProgramChange={setSelectedProgram}
+          submittedRef={submittedRef}
+          onSubmittedChange={setSubmittedRef}
         />
       </main>
       <Footer onSelectProgram={handleSelectProgram} />
